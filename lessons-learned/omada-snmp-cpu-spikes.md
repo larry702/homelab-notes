@@ -45,6 +45,16 @@ I turned SNMP off for the whole site at 08:14 and watched the same graph. It use
 After one last short burst at about 08:16, there were no more on any switch for nearly an hour. There was no comparable quiet period in the previous 12 hours. When I turned SNMP back on, bursts returned at about 09:14, on three switches at once.
 
 ![Switch CPU with SNMP on, off, then on again](snmp-on-off-on.png)
+How to read this graph:
+
+| Time | SNMP polling | What it shows |
+|---|---|---|
+| Before 08:14 | On, every 1 or 2 minutes | Apparent bursts lasting several minutes |
+| 08:14 to about 09:14 | Off | One last burst, then quiet |
+| About 09:14 to 10:00 | On, every 1 or 2 minutes | The bursts return |
+| After about 10:00 | On, every 4 minutes | Spikes remain, but there are fewer polls causing them. From 11:32 to 11:40, Garage (yellow) shows separate spikes 4 minutes apart |
+
+The spikes are still tall because each poll still costs the same. The average is what fell. This graph shows snapshots, so it can't show that average.
 
 **So SNMP was the cause.** But no SNMP job ran hourly, so the timing still made no sense.
 
