@@ -143,3 +143,4 @@ For ping checks, don't use `up`. It only shows that the ping tool ran, not that 
 5. **Go back to ideas you ruled out** when new evidence turns up.
 6. **Monitoring has a cost.** Poll only as often as you need, and don't collect the same data twice.
 7. **Changing how often you poll has knock-on effects.** Check rules, alerts and dashboards for time windows that are now too short.
+8. **Slower is better only up to a point.** Going from 1 minute to 4 cut average CPU from about 17% to 9%. Going to 5 would have saved perhaps another half a point, but Prometheus treats readings as out of date after 5 minutes by default, so graphs and rules could have had gaps. Find the tool's limit, then stay safely inside it.
