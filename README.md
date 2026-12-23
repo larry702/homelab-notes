@@ -9,6 +9,7 @@ My setup is mostly TP-Link Omada networking, Synology NAS, Home Assistant, and a
 | Date | Write-up | In one line |
 |---|---|---|
 | 2026-12-22 | [The hourly CPU bursts on my Omada switches weren't hourly](lessons-learned/omada-snmp-cpu-spikes.md) | SNMP polling spiked the CPU every minute, and the graph made it look like once an hour |
+| 2026-12-23 | [Automating Z-Wave controller backups without relying on the internal scheduler](lessons-learned/zwave-js-ui-automated-nvm-backup.md) | A missing scheduled NVM backup led to a centrally managed and independently verified backup process |
 
 ## ⚠️ Please note
 
